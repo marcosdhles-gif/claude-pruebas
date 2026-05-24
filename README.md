@@ -18,3 +18,7 @@ cd claude-pruebas
 ## Contribuir
 
 Las contribuciones son bienvenidas. Por favor abre un issue antes de enviar un PR.
+
+## Licencia
+
+Este proyecto está bajo la licencia [MIT](LICENSE).
